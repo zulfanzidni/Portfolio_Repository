@@ -40,6 +40,3 @@ The models were evaluated using multiple metrics including Mean Absolute Error (
   - **Hyperparameter Tuning**: Implement `GridSearchCV` or `RandomizedSearchCV` to fine-tune the parameters of the top-performing models (Random Forest and XGBoost) to squeeze out even more accuracy.
   - **Feature Engineering**: Create new meaningful features, such as the `volume` (x * y * z) of the diamond, which might have a stronger correlation with the price than individual dimensions.
   - **Categorical Encoding**: Experiment with One-Hot Encoding for categorical variables to evaluate if it improves the performance, particularly for non-tree-based algorithms.
-
-## 🔗 Full Repository Link
-[Insert your GitHub Repository Link here]
